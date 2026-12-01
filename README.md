@@ -48,12 +48,12 @@ Total: **9,394** lines of code across **89** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-01 | 3 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-01 | 5 | 11 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-03 | 5 | 14 | 0 | 0 | 0 | 17 |
-| 360d | 2025-12-05 | 6 | 16 | 0 | 3 | 0 | 74 |
-| last720d | 2024-12-10 | 6 | 16 | 0 | 3 | 0 | 74 |
+| 30d | 2026-11-01 | 1 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 3 | 7 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-02 | 5 | 11 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-04 | 5 | 14 | 0 | 0 | 0 | 17 |
+| 360d | 2025-12-06 | 6 | 16 | 0 | 3 | 0 | 74 |
+| last720d | 2024-12-11 | 6 | 16 | 0 | 3 | 0 | 74 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ordercli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:14:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:25:06Z._
