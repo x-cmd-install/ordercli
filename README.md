@@ -14,11 +14,11 @@ x install ordercli
 
 ## Code insight
 
-Total: **9,394** lines of code across **89** files in the top 5 languages.
+Total: **9,418** lines of code across **89** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,853 | 116 | 1,139 | 81 |
+| Go | 8,877 | 116 | 1,140 | 81 |
 | JavaScript | 410 | 7 | 48 | 3 |
 | Python | 72 | 2 | 18 | 3 |
 | Dockerfile | 29 | 1 | 3 | 1 |
@@ -33,27 +33,27 @@ Total: **9,394** lines of code across **89** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.4` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 88 · **Forks**: 17 · **Open issues**: 3 · **Contributors**: 4
+- **Stars**: 89 · **Forks**: 17 · **Open issues**: 3 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 16 · **Open PRs**: 1 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 74
+- **Releases**: 6 · **Merged PRs**: 17 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 75
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-12 | 3 | 7 | 1 | 0 | 0 | 7 |
-| 90d | 2026-09-12 | 5 | 10 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-14 | 5 | 14 | 1 | 0 | 0 | 17 |
-| 360d | 2025-12-16 | 6 | 16 | 1 | 3 | 0 | 74 |
-| last720d | 2024-12-21 | 6 | 16 | 1 | 3 | 0 | 74 |
+| 30d | 2026-11-12 | 1 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 3 | 8 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-13 | 5 | 11 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-15 | 5 | 15 | 0 | 0 | 0 | 18 |
+| 360d | 2025-12-17 | 6 | 17 | 0 | 3 | 0 | 75 |
+| last720d | 2024-12-22 | 6 | 17 | 0 | 3 | 0 | 75 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ordercli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:39:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:28:27Z._
