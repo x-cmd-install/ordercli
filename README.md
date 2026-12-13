@@ -38,22 +38,22 @@ Total: **9,418** lines of code across **89** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 89 · **Forks**: 17 · **Open issues**: 3 · **Contributors**: 4
+- **Stars**: 89 · **Forks**: 17 · **Open issues**: 4 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 17 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 75
+- **Releases**: 6 · **Merged PRs**: 17 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 75
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-13 | 3 | 8 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-13 | 5 | 11 | 0 | 0 | 0 | 11 |
-| last180d | 2026-06-15 | 5 | 15 | 0 | 0 | 0 | 18 |
-| 360d | 2025-12-17 | 6 | 17 | 0 | 3 | 0 | 75 |
-| last720d | 2024-12-22 | 6 | 17 | 0 | 3 | 0 | 75 |
+| 30d | 2026-11-13 | 1 | 4 | 0 | 0 | 1 | 1 |
+| last60d | 2026-10-14 | 3 | 8 | 0 | 0 | 1 | 6 |
+| 90d | 2026-09-14 | 5 | 8 | 0 | 0 | 1 | 8 |
+| last180d | 2026-06-16 | 5 | 15 | 0 | 0 | 1 | 18 |
+| 360d | 2025-12-18 | 6 | 17 | 0 | 3 | 1 | 31 |
+| last720d | 2024-12-23 | 6 | 17 | 0 | 3 | 1 | 75 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ordercli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:28:27Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:07:51Z._
