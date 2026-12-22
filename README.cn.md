@@ -14,11 +14,11 @@ x install ordercli
 
 ## 代码洞察
 
-合计: **9,418** 行代码（覆盖前 5 种语言、共 **89** 个文件）。
+合计: **9,205** 行代码（覆盖前 5 种语言、共 **91** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 8,877 | 116 | 1,140 | 81 |
+| Go | 8,664 | 103 | 1,122 | 83 |
 | JavaScript | 410 | 7 | 48 | 3 |
 | Python | 72 | 2 | 18 | 3 |
 | Dockerfile | 29 | 1 | 3 | 1 |
@@ -32,8 +32,8 @@ x install ordercli
 
 ## 发布
 
-- **最新版本**: `v0.2.4` (2026-11-16)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.2.5` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -42,33 +42,33 @@ x install ordercli
 
 ## 累计统计
 
-- **发布数**: 6 · **已合并 PR**: 17 · **开放 PR**: 0 · **已关闭 issue**: 3 · **开放 issue**: 1 · **提交数**: 75
+- **发布数**: 7 · **已合并 PR**: 20 · **开放 PR**: 0 · **已关闭 issue**: 4 · **开放 issue**: 0 · **提交数**: 78
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 0 | 0 | 1 | 1 |
-| last60d | 2026-10-22 | 2 | 5 | 0 | 0 | 1 | 4 |
-| 90d | 2026-09-22 | 3 | 8 | 0 | 0 | 1 | 8 |
-| last180d | 2026-06-24 | 5 | 15 | 0 | 0 | 1 | 18 |
-| 360d | 2025-12-26 | 5 | 17 | 0 | 3 | 1 | 31 |
-| last720d | 2024-12-31 | 6 | 17 | 0 | 3 | 1 | 75 |
+| 30d | 2026-11-22 | 1 | 4 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-23 | 3 | 8 | 0 | 1 | 0 | 7 |
+| 90d | 2026-09-23 | 4 | 11 | 0 | 1 | 0 | 11 |
+| last180d | 2026-06-25 | 6 | 18 | 0 | 1 | 0 | 21 |
+| 360d | 2025-12-27 | 6 | 20 | 0 | 4 | 0 | 34 |
+| last720d | 2025-01-01 | 7 | 20 | 0 | 4 | 0 | 78 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/ordercli/releases/download/v0.2.4/ASSET-INVENTORY.json) | 1.6 KiB | `other` |
-| [checksums.txt](https://github.com/steipete/ordercli/releases/download/v0.2.4/checksums.txt) | 858 B | `other` |
-| [ordercli_0.2.4_darwin_amd64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_darwin_amd64.tar.gz) | 3.3 MiB | `native/darwin/x64` |
-| [ordercli_0.2.4_darwin_arm64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_darwin_arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
-| [ordercli_0.2.4_linux_amd64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_linux_amd64.tar.gz) | 3.2 MiB | `native/linux/x64` |
-| [ordercli_0.2.4_linux_arm64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_linux_arm64.tar.gz) | 2.8 MiB | `native/linux/arm64` |
-| [ordercli_0.2.4_windows_amd64.zip](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_windows_amd64.zip) | 3.3 MiB | `native/win/x64` |
-| [ordercli_0.2.4_windows_arm64.zip](https://github.com/steipete/ordercli/releases/download/v0.2.4/ordercli_0.2.4_windows_arm64.zip) | 2.9 MiB | `native/win/arm64` |
-| [RELEASE-NOTES.md](https://github.com/steipete/ordercli/releases/download/v0.2.4/RELEASE-NOTES.md) | 422 B | `other` |
-| [SIGNING-MANIFEST.json](https://github.com/steipete/ordercli/releases/download/v0.2.4/SIGNING-MANIFEST.json) | 1.2 KiB | `other` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/ordercli/releases/download/v0.2.5/ASSET-INVENTORY.json) | 1.6 KiB | `other` |
+| [checksums.txt](https://github.com/steipete/ordercli/releases/download/v0.2.5/checksums.txt) | 858 B | `other` |
+| [ordercli_0.2.5_darwin_amd64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_darwin_amd64.tar.gz) | 3.2 MiB | `native/darwin/x64` |
+| [ordercli_0.2.5_darwin_arm64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_darwin_arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
+| [ordercli_0.2.5_linux_amd64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_linux_amd64.tar.gz) | 3.1 MiB | `native/linux/x64` |
+| [ordercli_0.2.5_linux_arm64.tar.gz](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_linux_arm64.tar.gz) | 2.8 MiB | `native/linux/arm64` |
+| [ordercli_0.2.5_windows_amd64.zip](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_windows_amd64.zip) | 3.3 MiB | `native/win/x64` |
+| [ordercli_0.2.5_windows_arm64.zip](https://github.com/steipete/ordercli/releases/download/v0.2.5/ordercli_0.2.5_windows_arm64.zip) | 2.9 MiB | `native/win/arm64` |
+| [RELEASE-NOTES.md](https://github.com/steipete/ordercli/releases/download/v0.2.5/RELEASE-NOTES.md) | 744 B | `other` |
+| [SIGNING-MANIFEST.json](https://github.com/steipete/ordercli/releases/download/v0.2.5/SIGNING-MANIFEST.json) | 1.2 KiB | `other` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ ordercli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:35:26Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:54:08Z._
